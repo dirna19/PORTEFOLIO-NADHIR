@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille technologique | Portfolio de Nadhir Saf Saf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">Nadhir Saf Saf</a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰ Menu</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">1. Profil</a></li>
+        <li><a href="projets.html">2. Projets</a></li>
+        <li><a href="stages.html">3. Stages</a></li>
+        <li><a class="active" href="veille.html">4. Veille technologique</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="inner">
+    <h1>Veille technologique</h1>
+    <p>Mon sujet : <strong>l'authentification sans mot de passe</strong> (passkeys, FIDO2, WebAuthn).</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- ===== Définition ===== -->
+  <section id="definition">
+    <h2>Définition de la veille technologique</h2>
+    <div class="card">
+      <p>
+        La veille technologique consiste à <strong>surveiller de manière régulière et organisée</strong> les évolutions
+        d'un domaine (nouveaux outils, nouvelles versions, failles de sécurité, bonnes pratiques) afin de les
+        <strong>collecter, analyser et partager</strong>. Elle permet de rester à jour, d'anticiper les changements
+        et de prendre de bonnes décisions techniques.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Outils et méthodes ===== -->
+  <section id="outils-methodes">
+    <h2>Outils et méthodes de veille</h2>
+    <h3 style="margin-top:0">Ma méthode en 4 étapes</h3>
+    <ol class="steps">
+      <li><strong>Définir</strong> un sujet précis, lié à mon métier de développeur.</li>
+      <li><strong>Collecter</strong> les informations à partir de sources fiables, une fois par semaine.</li>
+      <li><strong>Analyser</strong> : vérifier la date, la source, et résumer ce que j'en retiens.</li>
+      <li><strong>Conserver et partager</strong> : classer les articles dans Pearltrees.</li>
+    </ol>
+
+    <h3>Mes outils</h3>
+    <div class="grid three">
+      <div class="card">
+        <strong>Pearltrees</strong>
+        <p>Classer et conserver les articles collectés dans une collection que je présente sur ce site.</p>
+      </div>
+      <div class="card">
+        <strong>Notifications YouTube</strong>
+        <p>Recevoir une notification à chaque nouvelle vidéo des chaînes auxquelles je suis abonné.</p>
+      </div>
+      <div class="card">
+        <strong>Alertes Google</strong>
+        <p>Être prévenu par email quand un nouvel article mentionne « passkeys » ou « WebAuthn ».</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Sujet ===== -->
+  <section id="sujet">
+    <h2>Présentation du sujet choisi : l'authentification sans mot de passe</h2>
+
+    <h3 style="margin-top:0">Pourquoi ce sujet ?</h3>
+    <div class="card">
+      <p>
+        En développement web, presque tous les sites ont une page de connexion. Or le mot de passe est une faiblesse bien connue :
+        il peut être oublié, réutilisé, volé lors d'une fuite de données ou donné sur un faux site (hameçonnage).
+        Ce sujet touche directement ma spécialité SLAM, car c'est le développeur qui choisit comment les utilisateurs se connectent.
+      </p>
+    </div>
+
+    <h3>Le principe : remplacer le secret partagé par une preuve</h3>
+    <p>
+      Avec un mot de passe, l'utilisateur et le serveur partagent un secret. Avec l'authentification sans mot de passe,
+      on utilise la <strong>cryptographie à clé publique</strong> : une <strong>clé privée</strong> reste sur l'appareil de l'utilisateur,
+      et le serveur ne conserve que la <strong>clé publique</strong>. Il n'y a donc plus de secret à voler sur le serveur.
+    </p>
+
+    <h3>Comment se passe une connexion avec une passkey ?</h3>
+    <ol class="steps">
+      <li>Je demande à me connecter sur le site.</li>
+      <li>Le serveur envoie un <strong>défi</strong> unique à mon navigateur.</li>
+      <li>Je déverrouille ma passkey sur mon appareil (empreinte, visage ou code PIN). La biométrie reste sur l'appareil.</li>
+      <li>L'appareil <strong>signe le défi</strong> avec la clé privée.</li>
+      <li>Le serveur vérifie la signature avec la clé publique et m'autorise l'accès.</li>
+    </ol>
+
+    <h3>Vocabulaire à connaître</h3>
+    <table>
+      <thead><tr><th>Terme</th><th>Définition</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Passkey (clé d'accès)</strong></td><td>Identifiant lié à un compte, stocké sur un appareil ou une clé de sécurité, qui remplace le mot de passe. C'est le terme vu par l'utilisateur.</td></tr>
+        <tr><td><strong>FIDO2</strong></td><td>Standard d'authentification porté par la FIDO Alliance, qui regroupe l'ensemble de la technologie.</td></tr>
+        <tr><td><strong>WebAuthn</strong></td><td>API du navigateur que les sites utilisent pour demander l'authentification. C'est la partie que le développeur web manipule.</td></tr>
+        <tr><td><strong>Clé publique / clé privée</strong></td><td>Paire de clés : la privée reste sur l'appareil, la publique est enregistrée par le serveur.</td></tr>
+        <tr><td><strong>Hameçonnage (phishing)</strong></td><td>Fausse page qui cherche à voler les identifiants d'un utilisateur.</td></tr>
+      </tbody>
+    </table>
+
+    <h3>Avantages et limites</h3>
+    <div class="grid two">
+      <div class="card">
+        <strong>Avantages</strong>
+        <ul class="list">
+          <li>Résistance au hameçonnage : la passkey est liée au site d'origine, une fausse page ne peut pas l'utiliser.</li>
+          <li>Rien de partageable n'est stocké sur le serveur : une fuite de base de données est moins grave.</li>
+          <li>Connexion plus rapide, moins de mots de passe oubliés et de réinitialisations.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Limites</strong>
+        <ul class="list">
+          <li>L'ingénierie sociale, la compromission de l'appareil et la prise de contrôle du compte restent possibles.</li>
+          <li>Il faut prévoir une solution de secours si l'appareil est perdu.</li>
+          <li>Selon la CNIL, une passkey n'est pas forcément une authentification multifacteur : elle le devient si la clé est liée à un appareil verrouillé par un code PIN.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Où en est l'adoption en 2026 ?</h3>
+    <div class="grid three">
+      <div class="card">
+        <div class="stat">7 milliards</div>
+        <div class="stat-label">de passkeys utilisées dans le monde, selon la FIDO Alliance (octobre 2026)</div>
+      </div>
+      <div class="card">
+        <div class="stat">5 milliards</div>
+        <div class="stat-label">en mai 2026, pour la Journée mondiale des passkeys</div>
+      </div>
+      <div class="card">
+        <div class="stat">1 sur 3</div>
+        <div class="stat-label">connexions réussies utilisent désormais une passkey (Passkey Index 2026)</div>
+      </div>
+    </div>
+    <p class="small" style="margin-top:10px">
+      Nuance relevée dans le même rapport : 90 % des comptes actifs sont éligibles aux passkeys, mais seulement 42 % des comptes éligibles en ont une enregistrée.
+    </p>
+
+    <h3>Lien avec ma spécialité SLAM</h3>
+    <div class="card white">
+      <p>
+        Pour un développeur, le sujet concerne la page de connexion et la sécurité des comptes. Un site comme <strong>Travel World</strong>
+        peut proposer à ses utilisateurs de créer un compte pour enregistrer leurs préférences (goûts, budget, durée).
+        Proposer une connexion par passkey serait une <strong>piste d'évolution</strong> du projet, à la place d'un mot de passe à stocker et à protéger.
+        Côté code, cela passe par l'API WebAuthn du navigateur et une bibliothèque côté serveur.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Sources ===== -->
+  <section id="sources">
+    <h2>Sources et outils utilisés</h2>
+    <table>
+      <thead><tr><th>Source</th><th>Type</th><th>Pourquoi je la suis</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><a href="https://fidoalliance.org/passkeys/" target="_blank" rel="noopener">FIDO Alliance - Passkeys</a></td>
+          <td>Organisme de standardisation</td>
+          <td>Source de référence sur FIDO2 et les passkeys.</td>
+        </tr>
+        <tr>
+          <td><a href="https://cnil.fr/sites/cnil/files/2025-05/recommandation_relative_a_l_authentification_multifacteur.pdf" target="_blank" rel="noopener">CNIL - Recommandation sur l'authentification multifacteur</a></td>
+          <td>Autorité française</td>
+          <td>Cadre et recommandations applicables en France.</td>
+        </tr>
+        <tr>
+          <td><a href="https://www.scworld.com/tech-explainer/passwordless-authentication-passkeys-fido2-and-webauthn" target="_blank" rel="noopener">SC Media</a></td>
+          <td>Site d'actualité cybersécurité</td>
+          <td>Explications techniques sur FIDO2, WebAuthn et les passkeys.</td>
+        </tr>
+        <tr>
+          <td><a href="https://www.biometricupdate.com/202610/fido-alliance-counts-7-billion-passkeys-as-adoption-gains-momentum" target="_blank" rel="noopener">Biometric Update</a></td>
+          <td>Site d'actualité</td>
+          <td>Chiffres et actualités sur l'adoption.</td>
+        </tr>
+        <tr>
+          <td><a href="https://developers.google.com/identity/passkeys?hl=fr" target="_blank" rel="noopener">Google pour les développeurs - Clés d'accès</a></td>
+          <td>Documentation</td>
+          <td>Côté mise en œuvre pour les développeurs.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ===== Pearltrees ===== -->
+  <section id="pearltrees">
+    <h2>Ma veille sur Pearltrees</h2>
+    <!--
+      POUR AJOUTER TON PEARLTREES :
+      1. Ouvre ta collection sur Pearltrees, clique sur "Partager" puis "Intégrer".
+      2. Copie le code <iframe ...> fourni.
+      3. Colle-le ici à la place du bloc "placeholder" ci-dessous, puis ajoute class="embed pearltrees" à l'iframe.
+    -->
+    <div class="placeholder" style="padding:60px 18px">
+      <strong>iFrame Pearltrees</strong>
+      Ma collection de veille sera intégrée ici.
+    </div>
+  </section>
+
+  <!-- ===== Suivi ===== -->
+  <section id="suivi">
+    <h2>Suivi : informations et articles collectés</h2>
+    <table>
+      <thead><tr><th>Date de publication</th><th>Article</th><th>Source</th><th>Ce que j'en retiens</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>20 octobre 2026</td>
+          <td><a href="https://www.biometricupdate.com/202610/fido-alliance-counts-7-billion-passkeys-as-adoption-gains-momentum" target="_blank" rel="noopener">FIDO Alliance counts 7 billion passkeys as adoption gains momentum</a></td>
+          <td>Biometric Update</td>
+          <td>7 milliards de passkeys dans le monde. Plus d'une connexion réussie sur trois se fait avec une passkey, mais seulement 42 % des comptes éligibles en ont une.</td>
+        </tr>
+        <tr>
+          <td>16 septembre 2026</td>
+          <td><a href="https://www.scworld.com/tech-explainer/passwordless-authentication-passkeys-fido2-and-webauthn" target="_blank" rel="noopener">Passwordless authentication: passkeys, FIDO2, and WebAuthn</a></td>
+          <td>SC Media</td>
+          <td>FIDO2 est le standard, WebAuthn l'API du navigateur, les passkeys la version vue par l'utilisateur. Le phishing devient plus difficile, mais l'ingénierie sociale reste un risque.</td>
+        </tr>
+        <tr>
+          <td>7 mai 2026</td>
+          <td><a href="https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/" target="_blank" rel="noopener">FIDO Alliance Reports Accelerating Global Passkey Adoption on World Passkey Day 2026</a></td>
+          <td>FIDO Alliance</td>
+          <td>Environ 5 milliards de passkeys. 75 % des consommateurs en ont activé une, et 57 % des organisations utilisent encore des méthodes vulnérables au hameçonnage.</td>
+        </tr>
+        <tr>
+          <td>20 mars 2025</td>
+          <td><a href="https://cnil.fr/sites/cnil/files/2025-05/recommandation_relative_a_l_authentification_multifacteur.pdf" target="_blank" rel="noopener">Recommandation relative à l'authentification multifacteur</a></td>
+          <td>CNIL</td>
+          <td>Une passkey est cryptographiquement robuste mais n'est multifactorielle que si la clé est liée à un appareil verrouillé par un code PIN. Les données d'authentification ne doivent pas apparaître dans les journaux.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  <p>Portfolio BTS SIO SLAM - Nadhir Saf Saf - Session <span id="annee">2027</span></p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

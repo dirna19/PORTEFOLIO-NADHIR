@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets et réalisations | Portfolio de Nadhir Saf Saf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">Nadhir Saf Saf</a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu">☰ Menu</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">1. Profil</a></li>
+        <li><a class="active" href="projets.html">2. Projets</a></li>
+        <li><a href="stages.html">3. Stages</a></li>
+        <li><a href="veille.html">4. Veille technologique</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="inner">
+    <h1>Projets et réalisations en formation</h1>
+    <p>Mes deux projets du BTS SIO SLAM, avec leurs objectifs, leur organisation, les technologies utilisées et mes réalisations.</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- ===== Tableau de synthèse E5 ===== -->
+  <section id="synthese">
+    <h2>Tableau de synthèse E5</h2>
+    <p>Tableau de synthèse officiel (annexe 8-1) récapitulant mes réalisations et les compétences du Bloc 1 mises en œuvre, pour l'épreuve E5.</p>
+    <div class="actions">
+      <a class="btn" href="documents/tableau-synthese-E5.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+      <a class="btn outline" href="documents/tableau-synthese-E5.pdf" download>Télécharger (PDF)</a>
+      <a class="btn outline" href="documents/Tableau-synthese-E5-Nadhir-Saf-Saf.xlsx" download>Télécharger (Excel)</a>
+    </div>
+    <iframe class="embed pdf" src="documents/tableau-synthese-E5.pdf" title="Tableau de synthèse E5"></iframe>
+  </section>
+
+  <!-- ===== Compte-rendus de réalisations ===== -->
+  <section id="comptes-rendus">
+    <h2>Compte-rendus de réalisations</h2>
+    <table>
+      <thead>
+        <tr><th>Réalisation</th><th>Contexte</th><th>Statut</th><th>Compte rendu</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href="#projet1">R1 - Travel World</a></td>
+          <td>Projet de 2e année, en binôme</td>
+          <td><span class="status progress">En cours</span></td>
+          <td><a href="documents/compte-rendu-1-travel-world.pdf" target="_blank" rel="noopener">PDF</a></td>
+        </tr>
+        <tr>
+          <td><a href="#projet2">R2 - Maquette du site web d'IT Value Consulting</a></td>
+          <td>Stage de 1re année</td>
+          <td><span class="status done">Terminé</span></td>
+          <td><a href="documents/compte-rendu-2-maquette-site-itvc.pdf" target="_blank" rel="noopener">PDF</a></td>
+        </tr>
+        <tr>
+          <td><a href="stages.html#stage1">R3 - Découverte : commandes Linux, tickets et base de test</a></td>
+          <td>Stage de 1re année</td>
+          <td><span class="status done">Terminé</span></td>
+          <td><a href="documents/compte-rendu-3-linux-tickets-base-test.pdf" target="_blank" rel="noopener">PDF</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ===== PROJET 1 ===== -->
+  <section id="projet1">
+    <h2>Projet 1 : Travel World</h2>
+    <p><span class="status progress">En cours</span> &nbsp; Novembre 2026 - février 2027</p>
+
+    <h3>Période et objectifs</h3>
+    <div class="card">
+      <ul class="list">
+        <li><strong>Période :</strong> début en novembre 2026, fin prévue en février 2027.</li>
+        <li><strong>Objectif :</strong> créer un site web qui propose aux utilisateurs des <strong>voyages déjà organisés</strong>, sélectionnés selon leurs <strong>goûts, leur budget et la durée</strong> souhaitée.</li>
+        <li><strong>Besoin :</strong> simplifier la recherche d'un voyage en évitant à l'utilisateur de tout organiser lui-même.</li>
+      </ul>
+    </div>
+
+    <h3>Organisation et technologies</h3>
+    <div class="grid two">
+      <div class="card">
+        <strong>Organisation</strong>
+        <ul class="list">
+          <li>Projet réalisé en <strong>binôme</strong>, sans répartition de rôles fixe.</li>
+          <li>Code partagé et versionné sur <strong>GitHub</strong>.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <strong>Technologies</strong>
+        <div class="tags">
+          <span class="tag">PHP</span>
+          <span class="tag">Symfony</span>
+          <span class="tag">SQL</span>
+          <span class="tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Réalisations et avancement</h3>
+    <table>
+      <thead><tr><th>Élément</th><th>Statut</th></tr></thead>
+      <tbody>
+        <tr><td>Conception et création de la base de données</td><td><span class="status done">Fait</span></td></tr>
+        <tr><td>Création des destinations</td><td><span class="status done">Fait</span></td></tr>
+        <tr><td>Fixtures (jeu de données de test chargé automatiquement)</td><td><span class="status done">Fait</span></td></tr>
+        <tr><td>Formulaire de préférences (goûts, budget, durée)</td><td><span class="status todo">À faire</span></td></tr>
+        <tr><td>Sélection des voyages adaptés au profil de l'utilisateur</td><td><span class="status todo">À faire</span></td></tr>
+        <tr><td>Affichage des voyages proposés</td><td><span class="status todo">À faire</span></td></tr>
+      </tbody>
+    </table>
+
+    <h3>Documents</h3>
+    <div class="actions"><a class="btn" href="documents/compte-rendu-1-travel-world.pdf" target="_blank" rel="noopener">Compte rendu n°1 (PDF)</a></div>
+    <div class="grid three">
+      <div class="placeholder"><strong>Capture : dépôt GitHub</strong>images/travelworld-github.png</div>
+      <div class="placeholder"><strong>Capture : base de données</strong>images/travelworld-bdd.png</div>
+      <div class="placeholder"><strong>Capture : fixtures / entités</strong>images/travelworld-code.png</div>
+    </div>
+  </section>
+
+  <!-- ===== PROJET 2 ===== -->
+  <section id="projet2">
+    <h2>Projet 2 : Maquette du site web d'IT Value Consulting</h2>
+    <p><span class="status done">Terminé</span> &nbsp; Stage de 1re année, du 25 mai au 3 juillet 2026</p>
+
+    <h3>Période et objectifs</h3>
+    <div class="card">
+      <ul class="list">
+        <li><strong>Période :</strong> pendant le stage chez IT Value Consulting, du 25 mai au 3 juillet 2026.</li>
+        <li><strong>Objectif :</strong> concevoir la maquette graphique du site web de l'entreprise.</li>
+      </ul>
+    </div>
+
+    <h3>Organisation et technologies</h3>
+    <div class="grid two">
+      <div class="card">
+        <strong>Organisation</strong>
+        <ul class="list"><li>Réalisation menée pendant le stage, dans l'environnement de l'entreprise d'accueil.</li></ul>
+      </div>
+      <div class="card">
+        <strong>Technologies</strong>
+        <div class="tags">
+          <span class="tag">Figma</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Réalisations et documents</h3>
+    <div class="actions"><a class="btn" href="documents/compte-rendu-2-maquette-site-itvc.pdf" target="_blank" rel="noopener">Compte rendu n°2 (PDF)</a></div>
+    <ul class="list">
+      <li>Conception de la maquette du site web de l'entreprise avec Figma.</li>
+    </ul>
+    <div class="grid two" style="margin-top:16px">
+      <div class="placeholder"><strong>Maquettes Figma</strong>images/maquette-figma.png</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Portfolio BTS SIO SLAM - Nadhir Saf Saf - Session <span id="annee">2027</span></p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
